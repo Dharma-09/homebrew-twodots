@@ -7,6 +7,12 @@ cask "twodots" do
   desc "Notch app for music, calendar, tasks, timers, notifications and files"
   homepage "https://studionine.pages.dev/app.html?id=notch"
 
+  # The site's TwoDots page names the current download.
+  livecheck do
+    url "https://studionine.pages.dev/app.js"
+    regex(/TwoDots[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
+  end
+
   depends_on macos: :monterey
 
   app "TwoDots.app"
