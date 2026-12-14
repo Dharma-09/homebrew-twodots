@@ -1,5 +1,5 @@
 cask "twodots" do
-  version "0.1.7"
+  version "0.1.2"
   sha256 "2a6692f7575a5e0f281f58a2f3cbbf441530e3ab997433250935dc386f2aa182"
 
   url "https://github.com/Dharma-09/homebrew-twodots/releases/download/v#{version}/TwoDots-#{version}.dmg"
