@@ -2,8 +2,7 @@ cask "twodots" do
   version "0.1.5"
   sha256 "b19d34bb8c6b0b61f0cbe5e97cb1558d5c8266bbf78809969b5142cca78c7309"
 
-  url "https://github.com/Dharma-09/homebrew-twodots/releases/download/v#{version}/TwoDots-#{version}.dmg",
-      verified: "github.com/Dharma-09/homebrew-twodots/"
+  url "https://github.com/Dharma-09/homebrew-twodots/releases/download/v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
   desc "Notch app for music, calendar, tasks, timers, notifications and files"
   homepage "https://studionine.pages.dev/app.html?id=notch"
@@ -30,8 +29,12 @@ cask "twodots" do
 
   caveats <<~EOS
     TwoDots is free for one day, then US$2.99 once.
+    It lives in the notch at the top of the screen and has no Dock icon.
 
-    The first time you open it, macOS may say it cannot check TwoDots.
-    Open System Settings > Privacy & Security and click Open Anyway.
+    TwoDots is not notarised by Apple yet, so macOS may block it without a word.
+    If it does not appear, open it once, then go to System Settings >
+    Privacy & Security and click Open Anyway. Or, in Terminal:
+      xattr -dr com.apple.quarantine /Applications/TwoDots.app
+      open /Applications/TwoDots.app
   EOS
 end
