@@ -1,12 +1,12 @@
-# Homebrew tap for TwoDots
+# This tap has moved
+
+TwoDots now ships from the studio nine tap, together with the other studio nine apps.
+This repo is archived and gets no new versions.
 
 ```bash
-brew tap dharma-09/twodots
-brew trust dharma-09/twodots
-brew install --cask twodots
+brew untap dharma-09/twodots
+brew tap dharma-09/studionine https://github.com/Dharma-09/studionine
+brew install --cask dharma-09/studionine/twodots
 ```
 
-Homebrew asks you to trust a tap before it installs from it.
-
-TwoDots turns the MacBook notch into a home for music, your calendar, tasks, timers, notifications and files.
-Free for 7 days, then US$2.99 once. More at https://getstudionine.com/app.html?id=notch
+More at https://getstudionine.com/app.html?id=notch

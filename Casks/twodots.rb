@@ -2,17 +2,12 @@ cask "twodots" do
   version "0.3.0"
   sha256 "0b7137e4b540ad32f501744c389ab983f1540dbcad7501c665706c8521af7f2a"
 
-  url "https://github.com/Dharma-09/homebrew-twodots/releases/download/v#{version}/TwoDots-#{version}.dmg"
+  url "https://github.com/Dharma-09/studionine/releases/download/twodots-v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
   desc "Notch app for music, calendar, tasks, timers, notifications and files"
   homepage "https://getstudionine.com/app.html?id=notch"
 
-  # Each version's installer is a release of this tap.
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
+  # This tap has moved to dharma-09/studionine and gets no new versions.
   depends_on macos: :monterey
 
   app "TwoDots.app"
@@ -28,6 +23,11 @@ cask "twodots" do
   ]
 
   caveats <<~EOS
+    This tap has moved. For updates, switch to the studio nine tap:
+      brew untap dharma-09/twodots
+      brew tap dharma-09/studionine https://github.com/Dharma-09/studionine
+      brew install --cask dharma-09/studionine/twodots
+
     TwoDots is free for 7 days, then US$2.99 once.
     It lives in the notch at the top of the screen and has no Dock icon.
 
