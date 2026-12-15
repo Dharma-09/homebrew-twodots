@@ -9,4 +9,4 @@ brew install --cask twodots
 Homebrew asks you to trust a tap before it installs from it.
 
 TwoDots turns the MacBook notch into a home for music, your calendar, tasks, timers, notifications and files.
-Free for one day, then US$2.99 once. More at https://getstudionine.com/app.html?id=notch
+Free for 7 days, then US$2.99 once. More at https://getstudionine.com/app.html?id=notch

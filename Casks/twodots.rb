@@ -1,6 +1,6 @@
 cask "twodots" do
-  version "0.2.1"
-  sha256 "48693680a6fd2ebcc160b32d847c71368ee3ab4e9cb32fae8478d9a3db9ae886"
+  version "0.3.0"
+  sha256 "0b7137e4b540ad32f501744c389ab983f1540dbcad7501c665706c8521af7f2a"
 
   url "https://github.com/Dharma-09/homebrew-twodots/releases/download/v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
@@ -28,7 +28,7 @@ cask "twodots" do
   ]
 
   caveats <<~EOS
-    TwoDots is free for one day, then US$2.99 once.
+    TwoDots is free for 7 days, then US$2.99 once.
     It lives in the notch at the top of the screen and has no Dock icon.
 
     TwoDots is not notarised by Apple yet, so macOS may block it without a word.
