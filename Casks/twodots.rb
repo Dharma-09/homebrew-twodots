@@ -5,7 +5,7 @@ cask "twodots" do
   url "https://github.com/Dharma-09/homebrew-twodots/releases/download/v#{version}/TwoDots-#{version}.dmg"
   name "TwoDots"
   desc "Notch app for music, calendar, tasks, timers, notifications and files"
-  homepage "https://studionine.pages.dev/app.html?id=notch"
+  homepage "https://getstudionine.com/app.html?id=notch"
 
   # Each version's installer is a release of this tap.
   livecheck do
